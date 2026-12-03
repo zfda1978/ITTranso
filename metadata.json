@@ -1,0 +1,6 @@
+{
+  "name": "SeaTable ITSM",
+  "description": "Modern IT service management workspace built on SeaTable relational bases for incident tracking, asset CMDB, change control, and SLA automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
